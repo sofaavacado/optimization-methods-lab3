@@ -1,0 +1,4 @@
+case,status,objective,seconds,mip_gap,nodes,dual_bound,selected,disabled
+base,0,473.0,0.011960587999993777,0.0,1,473.0,T02;T06;T11;T12,
+deficit,0,541.0,0.005422483000003808,0.0,1,541.0,T03;T04;T08;T09;T11,T02
+stress,2,,0.0011021539999944707,,,,,T02;T06;T09;T12
